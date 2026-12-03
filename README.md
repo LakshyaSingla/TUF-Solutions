@@ -28,7 +28,7 @@
 | 0010 | [Balanced Paranthesis](./DSA/Linked-List/balanced-paranthesis) | [JAVA](./DSA/Linked-List/balanced-paranthesis/solution.java) | 🟡 Medium | `Linked-List` | `2026-09-24` |
 | 0011 | [Binary Subarrays With Sum](./DSA/Sliding-Window/binary-subarrays-with-sum) | [JAVA](./DSA/Sliding-Window/binary-subarrays-with-sum/solution.java) | 🔴 Hard | `Sliding-Window` | `2026-09-02` |
 | 0012 | [Book Allocation Problem](./DSA/Binary-Search/book-allocation-problem) | [JAVA](./DSA/Binary-Search/book-allocation-problem/solution.java) | 🔴 Hard | `Binary-Search` | `2026-10-17` |
-| 0013 | [Bottom view of BT](./DSA/Trees/bottom-view-of-bt) | [JAVA](./DSA/Trees/bottom-view-of-bt/solution.java) | 🟡 Medium | `Trees` | `2026-12-01` |
+| 0013 | [Bottom view of BT](./DSA/Trees/bottom-view-of-bt) | [JAVA](./DSA/Trees/bottom-view-of-bt/solution.java) | 🟡 Medium | `Trees` | `2026-12-03` |
 | 0014 | [Boundary Traversal](./DSA/Trees/boundary-traversal) | [JAVA](./DSA/Trees/boundary-traversal/solution.java) | 🟡 Medium | `Trees` | `2026-11-22` |
 | 0015 | [Candy](./DSA/Greedy/candy) | [JAVA](./DSA/Greedy/candy/solution.java) | 🔴 Hard | `Greedy` | `2026-08-29` |
 | 0016 | [Capacity to Ship Packages Within D Days](./DSA/Binary-Search/capacity-to-ship-packages-within-d-days) | [JAVA](./DSA/Binary-Search/capacity-to-ship-packages-within-d-days/solution.java) | 🔴 Hard | `Binary-Search` | `2026-10-15` |

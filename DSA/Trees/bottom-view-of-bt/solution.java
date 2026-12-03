@@ -9,32 +9,33 @@
  **/
 class Pair{
     TreeNode node;
-    int level;
-    Pair(TreeNode node, int level){
+    int x;
+
+    Pair(TreeNode node, int x){
         this.node = node;
-        this.level = level;
+        this.x = x;
     }
 }
 class Solution {
     public List<Integer> bottomView(TreeNode root) {
         //your code goes here
         List<Integer> ans = new ArrayList<>();
-        if(root == null) return ans;
+        if(root == null ) return ans;
 
-        TreeMap<Integer, Integer> mpp = new TreeMap<>();
+        Map<Integer, Integer> mpp = new TreeMap<>();
         Queue<Pair> q = new LinkedList<>();
         q.offer(new Pair(root, 0));
 
         while(!q.isEmpty()){
             Pair pair = q.poll();
             TreeNode node = pair.node;
-            int level = pair.level;
+            int x = pair.x;
 
-            mpp.put(level, node.data);
-            if(node.left != null) q.offer(new Pair(node.left, level - 1));
-            if(node.right != null) q.offer(new Pair(node.right, level + 1));
+            mpp.put(x, node.data);
+
+            if(node.left != null) q.offer(new Pair(node.left, x - 1));
+            if(node.right != null) q.offer(new Pair(node.right, x + 1));
         }
-        
         for(int value : mpp.values()){
             ans.add(value);
         }
