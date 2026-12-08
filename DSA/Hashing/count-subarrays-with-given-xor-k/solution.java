@@ -1,9 +1,8 @@
 class Solution {
     public int subarraysWithXorK(int[] nums, int k) {
-      int n = nums.length;
       int xor = 0, count = 0;
       Map<Integer, Integer> mpp = new HashMap<>();
-      for(int i = 0; i < n; i++){
+      for(int i = 0; i < nums.length; i++){
         xor ^= nums[i];
         if(xor == k) count++;
         int rem = xor ^ k;
