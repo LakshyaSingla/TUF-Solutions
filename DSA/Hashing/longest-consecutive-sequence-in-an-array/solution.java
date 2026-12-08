@@ -3,8 +3,10 @@ class Solution {
         int longest = 1;
         int n = nums.length;
         Set<Integer> st = new HashSet<>();
+
         for(int num : nums){
             st.add(num);
+
         }
 
         for(int num : nums){
@@ -13,8 +15,9 @@ class Solution {
                 int count = 1;
 
                 while(st.contains(x + 1)){
-                    x = x + 1;
+                    x++;
                     count++;
+                    
                 }
                 longest = Math.max(longest, count);
             }
