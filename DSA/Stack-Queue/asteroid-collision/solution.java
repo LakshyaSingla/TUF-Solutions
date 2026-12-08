@@ -1,24 +1,25 @@
 class Solution {
     public int[] asteroidCollision(int[] asteroids) {
-    List<Integer> temp = new ArrayList<>();
+    List<Integer> ls = new ArrayList<>();
     int n = asteroids.length;
+    
     for(int i = 0; i < n; i++){
         if(asteroids[i] > 0){
-            temp.add(asteroids[i]);
+            ls.add(asteroids[i]);
         }else{
-            while(!temp.isEmpty() && temp.get(temp.size() - 1) > 0 && temp.get(temp.size() - 1) < Math.abs(asteroids[i])){
-                temp.remove(temp.size() - 1);
+            while(!ls.isEmpty() && ls.get(ls.size() - 1) > 0 && (ls.get(ls.size() -1) < Math.abs(asteroids[i]))){
+                ls.remove(ls.size() - 1);
             }
-            if(!temp.isEmpty() && temp.get(temp.size() - 1) == Math.abs(asteroids[i])){
-                temp.remove(temp.size() - 1);
-            }else if(temp.isEmpty() || temp.get(temp.size() - 1) < 0){
-                temp.add(asteroids[i]);
+            if(!ls.isEmpty() && ls.get(ls.size() - 1) == Math.abs(asteroids[i])){
+                ls.remove(ls.size() - 1);
+            }else if(ls.isEmpty() || ls.get(ls.size() - 1) < 0){
+                ls.add(asteroids[i]);
             }
         }
     }
-    int[] ans = new int[temp.size()];
-    for(int i = 0; i < temp.size(); i++){
-        ans[i] = temp.get(i);
+    int[] ans = new int[ls.size()];
+    for(int i = 0; i < ans.length; i++){
+        ans[i] = ls.get(i);
     }
     return ans;
     }
