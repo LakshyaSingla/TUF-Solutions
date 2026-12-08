@@ -1,13 +1,13 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        int sum = 0, count = 0;
         int n = nums.length;
+        int sum = 0, count = 0;
+
         Map<Integer, Integer> mpp = new HashMap<>();
         for(int i = 0; i < n; i++){
             sum += nums[i];
-            if(sum == k){
-                count++;
-            }
+            if(sum == k) count++;
+
             int rem = sum - k;
             if(mpp.containsKey(rem)){
                 count += mpp.get(rem);
