@@ -1,6 +1,6 @@
-# [Combination Sum III](https://takeuforward.org/practice/dsa/combination-sum-iii)
+# [Combination Sum III](https://takeuforward.org/practice/dsa/combination-sum-iii?category=faqs-medium&source=strivers-a2z-dsa-sheet)
 
-![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-eab308?style=for-the-badge)
+![Difficulty: Pro](https://img.shields.io/badge/Difficulty-Pro-ef4444?style=for-the-badge)
 
 ---
 
