@@ -14,21 +14,20 @@ class Solution {
         List<List<Integer>> ans = new ArrayList<>();
         if(root == null) return ans;
         List<Integer> path = new ArrayList<>();
-        dfs(root, path, ans);
+        findPath(root, path, ans);
         return ans;
     }
-    void dfs(TreeNode node, List<Integer> path, List<List<Integer>> ans){
-        if(node == null) return;
+    void findPath(TreeNode root, List<Integer> path, List<List<Integer>> ans){
+        if(root == null) return;
+        path.add(root.data);
 
-        path.add(node.data);
-
-        if(node.left == null && node.right == null){
+        if(root.left == null && root.right == null){
             ans.add(new ArrayList<>(path));
         }else{
-            dfs(node.left, path, ans);
-            dfs(node.right, path, ans);
+            findPath(root.left, path, ans);
+            findPath(root.right, path, ans);
         }
-
         path.remove(path.size() - 1);
+        return;
     }
 }
