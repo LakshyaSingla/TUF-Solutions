@@ -11,34 +11,23 @@
 class Solution {
     public List<Integer> floorCeilOfBST(TreeNode root, int key) {
         //your code goes here
-        int floor = -1;
-        int ceil = -1;
-
-        TreeNode curr = root;
-        while(curr != null){
-            if(curr.data == key){
-                floor = curr.data;
-                break;
-            }
-            if(curr.data < key){
-                floor = curr.data;
-                curr = curr.right;
+        int floor = -1, ceil = -1;
+        TreeNode temp = root;
+        while(temp != null){
+            if(temp.data <= key){
+                floor = temp.data;
+                temp = temp.right;
             }else{
-                curr = curr.left;
+                temp = temp.left;
             }
         }
-
-        curr = root;
-        while(curr != null){
-            if(curr.data == key){
-                ceil = curr.data;
-                break;
-            }
-            if(curr.data > key){
-                ceil = curr.data;
-                curr = curr.left;
+        temp = root;
+        while(temp != null){
+            if(temp.data >= key){
+                ceil = temp.data;
+                temp = temp.left;
             }else{
-                curr = curr.right;
+                temp = temp.right;
             }
         }
         return Arrays.asList(floor, ceil);

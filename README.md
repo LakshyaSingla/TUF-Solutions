@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **283** | 98 | 133 | 52 | `2026-12-13` |
+| **283** | 98 | 133 | 52 | `2026-12-15` |
 
 ---
 
@@ -85,7 +85,7 @@
 | 0067 | [First and last occurrence](./DSA/Binary-Search/first-and-last-occurrence) | [JAVA](./DSA/Binary-Search/first-and-last-occurrence/solution.java) | 🟡 Medium | `Binary-Search` | `2026-10-14` |
 | 0068 | [Flatten Binary Tree to Linked List](./DSA/Trees/flatten-binary-tree-to-linked-list) | [JAVA](./DSA/Trees/flatten-binary-tree-to-linked-list/solution.java) | 🔴 Hard | `Trees` | `2026-12-07` |
 | 0069 | [Flattening of LL](./DSA/Arrays/flattening-of-ll) | [JAVA](./DSA/Arrays/flattening-of-ll/solution.java) | 🔴 Hard | `Arrays` | `2026-10-04` |
-| 0070 | [Floor and Ceil in a BST](./DSA/Trees/floor-and-ceil-in-a-bst) | [JAVA](./DSA/Trees/floor-and-ceil-in-a-bst/solution.java) | 🟡 Medium | `Trees` | `2026-12-11` |
+| 0070 | [Floor and Ceil in a BST](./DSA/Trees/floor-and-ceil-in-a-bst) | [JAVA](./DSA/Trees/floor-and-ceil-in-a-bst/solution.java) | 🟡 Medium | `Trees` | `2026-12-15` |
 | 0071 | [Floor and Ceil in Sorted Array](./DSA/Binary-Search/floor-and-ceil-in-sorted-array) | [JAVA](./DSA/Binary-Search/floor-and-ceil-in-sorted-array/solution.java) | 🟢 Easy | `Binary-Search` | `2026-09-04` |
 | 0072 | [Fractional Knapsack](./DSA/Greedy/fractional-knapsack) | [JAVA](./DSA/Greedy/fractional-knapsack/solution.java) | 🟡 Medium | `Greedy` | `2026-10-25` |
 | 0073 | [Fruit Into Baskets](./DSA/Sliding-Window/fruit-into-baskets) | [JAVA](./DSA/Sliding-Window/fruit-into-baskets/solution.java) | 🟡 Medium | `Sliding-Window` | `2026-10-21` |
