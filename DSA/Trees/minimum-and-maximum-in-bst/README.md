@@ -1,4 +1,4 @@
-# [Minimum and Maximum in BST](https://takeuforward.org/practice/dsa/minimum-and-maximum-in-bst?category=theory-and-basics&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [Minimum and Maximum in BST](https://takeuforward.org/practice/dsa/minimum-and-maximum-in-bst?category=theory-and-basics&source=strivers-a2z-dsa-sheet)
 
 ![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
 
