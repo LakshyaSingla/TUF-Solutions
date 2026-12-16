@@ -1,4 +1,4 @@
-# [Move Zeros to End](https://takeuforward.org/practice/dsa/move-zeros-to-end?category=logic-building&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [248. Move Zeros to End](https://takeuforward.org/practice/dsa/move-zeros-to-end?solution=optimal)
 
 ![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
 
