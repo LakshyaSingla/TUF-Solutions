@@ -8,6 +8,7 @@ class Solution {
                 matrix[j][i] = temp;
             }
         }
+
         for(int i = 0; i < n; i++){
             int left = 0, right = n - 1;
             while(left < right){
