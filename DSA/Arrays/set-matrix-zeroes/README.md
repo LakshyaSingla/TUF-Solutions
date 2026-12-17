@@ -1,4 +1,4 @@
-# [Set Matrix Zeroes](https://takeuforward.org/practice/dsa/set-matrix-zeroes?category=faqs-medium&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [Set Matrix Zeroes](https://takeuforward.org/practice/dsa/set-matrix-zeroes?category=faqs-medium&source=strivers-a2z-dsa-sheet)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
@@ -6,7 +6,7 @@
 
 ## 📝 Problem Statement
 
-Given an **m x n** integer matrix matrix, if an element is **0** , set its entire row and column to 0. **You must do it in place.**
+Given an **m x n** integer matrix, if an element is **0** , set its entire row and column to 0. **You must do it in place.**
 
 ### Example 1:
 
