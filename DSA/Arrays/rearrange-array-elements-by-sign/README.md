@@ -1,4 +1,4 @@
-# [Rearrange array elements by sign](https://takeuforward.org/practice/dsa/rearrange-array-elements-by-sign?source=strivers-a2z-dsa-sheet&category=faqs-medium)
+# [Rearrange array elements by sign](https://takeuforward.org/practice/dsa/rearrange-array-elements-by-sign?category=faqs-medium&source=strivers-a2z-dsa-sheet)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
