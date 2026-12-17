@@ -1,20 +1,20 @@
 class Solution {
-    List<Integer> generateRow(int row){
-        List<Integer> ansRow = new ArrayList<>();
-        ansRow.add(1);
-        long res = 1;
-        for(int i = 1; i < row; i++){
-            res *= (row - i);
-            res /= i;
-            ansRow.add((int)res);
+        List<Integer> genRow(int n){
+            List<Integer> row = new ArrayList<>();
+            row.add(1);
+            long res = 1;
+            for(int i = 1; i < n; i++){
+                res *= n - i;
+                res /= i;
+                row.add((int) res);
+            }
+            return row;
         }
-        return ansRow;
-    }
     public List<List<Integer>> pascalTriangleIII(int n) {
         List<List<Integer>> ans = new ArrayList<>();
 
         for(int i = 1; i <= n; i++){
-            ans.add(generateRow(i));
+            ans.add(genRow(i));
         }
         return ans;
     }
