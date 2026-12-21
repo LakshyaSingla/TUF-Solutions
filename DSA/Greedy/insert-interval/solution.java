@@ -1,11 +1,10 @@
 class Solution {
     public int[][] insertNewInterval(int[][] Intervals, int[] newInterval) {
         //your code goes here
-        int i = 0;
-        int n = Intervals.length;
-        List<int[]> ans = new ArrayList<>();
+        int i = 0, n = Intervals.length;
+        List<int[]> arr = new ArrayList<>();
         while(i < n && Intervals[i][1] < newInterval[0]){
-            ans.add(Intervals[i]);
+            arr.add(Intervals[i]);
             i++;
         }
         while(i < n && Intervals[i][0] <= newInterval[1]){
@@ -13,11 +12,16 @@ class Solution {
             newInterval[1] = Math.max(newInterval[1], Intervals[i][1]);
             i++;
         }
-        ans.add(newInterval);
+        arr.add(newInterval);
         while(i < n){
-            ans.add(Intervals[i]);
+            arr.add(Intervals[i]);
             i++;
         }
-        return ans.toArray(new int[ans.size()][]);
+        int[][] ans = new int[arr.size()][2];
+        for(int j = 0; j < arr.size(); j++){
+            ans[j][0] = arr.get(j)[0];
+            ans[j][1] = arr.get(j)[1];
+        }
+        return ans;
     }
 }
