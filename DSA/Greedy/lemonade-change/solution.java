@@ -8,22 +8,22 @@ class Solution {
                 five++;
             }else if(bills[i] == 10){
                 if(five >= 1){
-                    five--;
                     ten++;
+                    five--;
                 }else{
                     return false;
                 }
             }else{
                 if(five >= 1 && ten >= 1){
-                    five--;
+                     five--;
                     ten--;
                 }else if(five >= 3){
-                    five = five - 3;
+                    five -= 3;
+                   
                 }else{
                     return false;
                 }
             }
-
         }
         return true;
     }
