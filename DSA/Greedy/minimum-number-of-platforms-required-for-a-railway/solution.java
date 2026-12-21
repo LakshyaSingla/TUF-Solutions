@@ -3,12 +3,13 @@ class Solution {
         //your code goes here
         Arrays.sort(Arrival);
         Arrays.sort(Departure);
-        int count = 0;
-        int l = 0, r = 0, max = 0;
-        while(l < Arrival.length){
+        int n = Arrival.length;
+        int max = 0, count = 0;
+        int l = 0, r= 0;
+        while(l < n){
             if(Arrival[l] <= Departure[r]){
                 count++;
-                max = Math.max(max, count);
+                max= Math.max(max, count);
                 l++;
             }else{
                 count--;
