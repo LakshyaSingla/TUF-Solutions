@@ -3,11 +3,12 @@ class Solution {
         //your code goes here
         int n = Student.length;
         int m = Cookie.length;
-        int l = 0, r = 0;
+
         Arrays.sort(Student);
         Arrays.sort(Cookie);
+        int l = 0, r= 0;
         while(l < n && r < m){
-            if(Student[l] <= Cookie[r]){
+            if(Cookie[r] >= Student[l]){
                 l++;
             }
             r++;

@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **290** | 98 | 137 | 55 | `2026-12-20` |
+| **290** | 98 | 137 | 55 | `2026-12-21` |
 
 ---
 
@@ -23,7 +23,7 @@
 | 0005 | [Add one to a number represented by LL](./DSA/Linked-List/add-one-to-a-number-represented-by-ll) | [JAVA](./DSA/Linked-List/add-one-to-a-number-represented-by-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-09-24` |
 | 0006 | [Add two numbers in Linked List](./DSA/Linked-List/add-two-numbers-in-linked-list) | [JAVA](./DSA/Linked-List/add-two-numbers-in-linked-list/solution.java) | 🟡 Medium | `Linked-List` | `2026-09-15` |
 | 0007 | [Aggressive Cows](./DSA/Binary-Search/aggressive-cows) | [JAVA](./DSA/Binary-Search/aggressive-cows/solution.java) | 🔴 Hard | `Binary-Search` | `2026-10-17` |
-| 0008 | [Assign Cookies](./DSA/Greedy/assign-cookies) | [JAVA](./DSA/Greedy/assign-cookies/solution.java) | 🟡 Medium | `Greedy` | `2026-10-25` |
+| 0008 | [Assign Cookies](./DSA/Greedy/assign-cookies) | [JAVA](./DSA/Greedy/assign-cookies/solution.java) | 🟡 Medium | `Greedy` | `2026-12-21` |
 | 0009 | [Asteroid Collision](./DSA/Stack-Queue/asteroid-collision) | [JAVA](./DSA/Stack-Queue/asteroid-collision/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-08` |
 | 0010 | [Balanced Paranthesis](./DSA/Linked-List/balanced-paranthesis) | [JAVA](./DSA/Linked-List/balanced-paranthesis/solution.java) | 🟡 Medium | `Linked-List` | `2026-09-24` |
 | 0011 | [Binary Subarrays With Sum](./DSA/Sliding-Window/binary-subarrays-with-sum) | [JAVA](./DSA/Sliding-Window/binary-subarrays-with-sum/solution.java) | 🔴 Hard | `Sliding-Window` | `2026-09-02` |
