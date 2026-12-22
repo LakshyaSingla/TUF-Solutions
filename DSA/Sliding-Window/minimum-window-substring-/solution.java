@@ -4,7 +4,7 @@ class Solution {
         int n = s.length();
         int m = t.length();
 
-        int l = 0, r = 0, sIndex = -1, minLen = Integer.MAX_VALUE, count = 0;
+        int min = Integer.MAX_VALUE, sIndex = -1, l = 0, r= 0, count = 0;
         int[] hash = new int[256];
         for(int i = 0; i < m; i++){
             hash[t.charAt(i)]++;
@@ -14,20 +14,18 @@ class Solution {
                 count++;
             }
             hash[s.charAt(r)]--;
-
             while(count == m){
-                if((r - l + 1) < minLen){
-                    minLen = r - l + 1;
+                int len = r - l + 1;
+                if(len < min){
+                    min = len;
                     sIndex = l;
                 }
                 hash[s.charAt(l)]++;
-                if(hash[s.charAt(l)] > 0){
-                    count--;
-                }
+                if(hash[s.charAt(l)] > 0) count--;
                 l++;
             }
             r++;
         }
-        return (sIndex == -1) ? "" : s.substring(sIndex, sIndex + minLen);
+        return (sIndex == -1) ? "" : s.substring(sIndex, sIndex + min);
     }
 }
