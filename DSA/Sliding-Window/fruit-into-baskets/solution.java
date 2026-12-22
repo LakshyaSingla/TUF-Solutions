@@ -2,7 +2,7 @@ class Solution {
     public int totalFruits(int[] fruits) {
         //your code goes here
         int n = fruits.length;
-        int max = 0, l = 0, r = 0;
+        int l = 0, r= 0, max = 0;
         Map<Integer, Integer> mpp = new HashMap<>();
         while(r < n){
             mpp.put(fruits[r], mpp.getOrDefault(fruits[r], 0) + 1);
@@ -15,7 +15,7 @@ class Solution {
                 l++;
             }
             if(mpp.size() <= 2){
-                max = Math.max(max, r - l + 1);
+                max = Math.max(max, r- l + 1);
             }
             r++;
         }
