@@ -1,14 +1,13 @@
 class Solution {
     public long solve(int[] bt) {
         //your code goes here
-        int n = bt.length;
-        long waitTime = 0, time = 0;
         Arrays.sort(bt);
-        for(int i = 0; i < n; i++){
-            waitTime += time;
-            time += bt[i];
-
+        int n = bt.length;
+        long wait = 0, time = 0;
+        for(int num : bt){
+            wait += time;
+            time += num;
         }
-        return waitTime / n;
+        return wait / n;
     }
 }
