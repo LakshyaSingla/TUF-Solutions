@@ -1,4 +1,4 @@
-# [Children Sum Property in Binary Tree](https://takeuforward.org/practice/dsa/children-sum-property-in-binary-tree?source=strivers-a2z-dsa-sheet&category=medium-problems&solution=solution)
+# [Children Sum Property in Binary Tree](https://takeuforward.org/practice/dsa/children-sum-property-in-binary-tree?category=medium-problems&source=strivers-a2z-dsa-sheet)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
