@@ -15,12 +15,14 @@ class Solution {
         height(root, diameter);
         return diameter[0];
     }
-    int height(TreeNode root, int[] diameter){
-        if(root == null) return 0;
+    int height(TreeNode node, int[] diameter){
+        if(node == null) return 0;
 
-        int left = height(root.left, diameter);
-        int right = height(root.right, diameter);
+        int left = height(node.left, diameter);
+        int right = height(node.right, diameter);
+
         diameter[0] = Math.max(diameter[0], left + right);
+
         return 1 + Math.max(left, right);
     }
 }

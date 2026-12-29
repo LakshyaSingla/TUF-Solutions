@@ -1,4 +1,4 @@
-# [Diameter of Binary Tree](https://takeuforward.org/practice/dsa/diameter-of-binary-tree?category=medium-problems&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [Diameter of Binary Tree](https://takeuforward.org/practice/dsa/diameter-of-binary-tree?category=medium-problems&source=strivers-a2z-dsa-sheet)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 

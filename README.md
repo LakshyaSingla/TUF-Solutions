@@ -67,7 +67,7 @@
 | 0049 | [Deletion of the Kth element of Linked List](./DSA/Linked-List/deletion-of-the-kth-element-of-linked-list) | [JAVA](./DSA/Linked-List/deletion-of-the-kth-element-of-linked-list/solution.java) | 🟢 Easy | `Linked-List` | `2026-09-14` |
 | 0050 | [Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-linked-list) | [JAVA](./DSA/Linked-List/deletion-of-the-tail-of-linked-list/solution.java) | 🟢 Easy | `Linked-List` | `2026-09-11` |
 | 0051 | [Detect a loop in LL](./DSA/Linked-List/detect-a-loop-in-ll) | [JAVA](./DSA/Linked-List/detect-a-loop-in-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-09-19` |
-| 0052 | [Diameter of Binary Tree](./DSA/Trees/diameter-of-binary-tree) | [JAVA](./DSA/Trees/diameter-of-binary-tree/solution.java) | 🟡 Medium | `Trees` | `2026-11-19` |
+| 0052 | [Diameter of Binary Tree](./DSA/Trees/diameter-of-binary-tree) | [JAVA](./DSA/Trees/diameter-of-binary-tree/solution.java) | 🟡 Medium | `Trees` | `2026-12-29` |
 | 0053 | [Factorial of a Given Number](./DSA/General/factorial-of-a-given-number) | [JAVA](./DSA/General/factorial-of-a-given-number/solution.java) | 🟢 Easy | `General` | `2026-08-11` |
 | 0054 | [Fibonacci Number](./DSA/General/fibonacci-number) | [JAVA](./DSA/General/fibonacci-number/solution.java) | 🟢 Easy | `General` | `2026-08-11` |
 | 0055 | [Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [JAVA](./DSA/Linked-List/find-middle-of-linked-list/solution.java) | 🟢 Easy | `Linked-List` | `2026-09-18` |
