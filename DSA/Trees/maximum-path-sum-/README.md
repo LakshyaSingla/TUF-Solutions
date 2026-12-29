@@ -22,7 +22,7 @@ The total of each node's values along a path is its **path sum** . Return the **
 
 The path is 15 -> -10 -> 20 -> 9.
 
-<img src="https://static.takeuforward.org/content/ProblemSetter-gLEBhSXO">
+<img src="https://static.takeuforward.org/content/1797929848_AnkaTj4Q.webp">
 
 ### Example 2:
 
@@ -34,11 +34,7 @@ The path is 15 -> -10 -> 20 -> 9.
 
 The path is 15 -> 20 -> 7.
 
-<img src="https://static.takeuforward.org/content/ProblemSetter-BBBySXwH">
-
-### Example 3:
-
-<h3 class="ProblemPanel-module__qBixIa__sectionTitle mb-0!">Example 3:</h3>
+<img src="https://static.takeuforward.org/content/1797929851_a27YZHpZ.webp">
 
 Still unsure what the problem is asking ?
 

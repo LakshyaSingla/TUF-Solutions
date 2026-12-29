@@ -21,7 +21,6 @@ class Solution {
 
         int left = Math.max(0, path(root.left, max));
         int right = Math.max(0, path(root.right, max));
-
         max[0] = Math.max(max[0], root.data + left + right);
         return root.data + Math.max(left, right);
     }
