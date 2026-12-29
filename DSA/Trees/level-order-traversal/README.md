@@ -20,7 +20,7 @@ Given the root of a binary tree, return the **level order** traversal of its nod
 
 ### Example 2:
 
-**Input:** &nbsp;root = [1, 4, null, 4 2]
+**Input:** &nbsp;root = [1, 4, null, 4, 2]
 
 **Output:** &nbsp;[ [1] , [4] , [4, 2] ]
 
