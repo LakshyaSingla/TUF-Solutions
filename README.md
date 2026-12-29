@@ -34,7 +34,7 @@
 | 0016 | [Capacity to Ship Packages Within D Days](./DSA/Binary-Search/capacity-to-ship-packages-within-d-days) | [JAVA](./DSA/Binary-Search/capacity-to-ship-packages-within-d-days/solution.java) | 🔴 Hard | `Binary-Search` | `2026-10-15` |
 | 0017 | [Celebrity Problem](./DSA/Stack-Queue/celebrity-problem) | [JAVA](./DSA/Stack-Queue/celebrity-problem/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-10-06` |
 | 0018 | [Check for balanced binary tree](./DSA/Trees/check-for-balanced-binary-tree) | [JAVA](./DSA/Trees/check-for-balanced-binary-tree/solution.java) | 🟡 Medium | `Trees` | `2026-12-29` |
-| 0019 | [Check for symmetrical BTs](./DSA/Trees/check-for-symmetrical-bts) | [JAVA](./DSA/Trees/check-for-symmetrical-bts/solution.java) | 🟡 Medium | `Trees` | `2026-11-21` |
+| 0019 | [Check for symmetrical BTs](./DSA/Trees/check-for-symmetrical-bts) | [JAVA](./DSA/Trees/check-for-symmetrical-bts/solution.java) | 🟡 Medium | `Trees` | `2026-12-29` |
 | 0020 | [Check if a Number is Prime or Not](./DSA/General/check-if-a-number-is-prime-or-not) | [JAVA](./DSA/General/check-if-a-number-is-prime-or-not/solution.java) | 🟢 Easy | `General` | `2026-08-11` |
 | 0021 | [Check if a tree is a BST or not](./DSA/Trees/check-if-a-tree-is-a-bst-or-not) | [JAVA](./DSA/Trees/check-if-a-tree-is-a-bst-or-not/solution.java) | 🟡 Medium | `Trees` | `2026-12-15` |
 | 0022 | [Check if LL is palindrome or not](./DSA/Linked-List/check-if-ll-is-palindrome-or-not) | [JAVA](./DSA/Linked-List/check-if-ll-is-palindrome-or-not/solution.java) | 🟡 Medium | `Linked-List` | `2026-09-19` |

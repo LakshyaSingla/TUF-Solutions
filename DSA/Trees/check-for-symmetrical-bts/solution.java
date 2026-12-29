@@ -11,15 +11,14 @@
 class Solution {
     public boolean isSymmetric(TreeNode root) {
         //your code goes here
-        return (root == null) || symmetry(root.left, root.right);
+        return (root == null) || func(root.left, root.right);
     }
-    boolean symmetry(TreeNode left, TreeNode right){
+    boolean func(TreeNode left, TreeNode right){
         if(left == null || right == null){
             return (left == right);
         }
-
         if(left.data != right.data) return false;
 
-        return (symmetry(left.left, right.right)) && (symmetry(left.right, right.left));
+        return func(left.left, right.right) && func(left.right, right.left);
     }
 }
