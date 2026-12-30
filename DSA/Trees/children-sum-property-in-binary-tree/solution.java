@@ -8,12 +8,12 @@ class Solution {
     boolean checkChildrenSum(TreeNode root) { 
         // Your code goes here
         if(root == null) return true;
-        if(root.left == null && root.right == null){
-            return true;
-        }
+        if(root.left == null && root.right == null) return true;
+
         int left = (root.left != null) ? root.left.val : 0;
-        int right = (root.right != null) ? root.right.val : 0;
-        if(root.val != (left + right)) return false;
+        int right = root.right != null ? root.right.val : 0;
+
+        if(left + right != root.val) return false;
         return checkChildrenSum(root.left) && checkChildrenSum(root.right); 
     }
 }
