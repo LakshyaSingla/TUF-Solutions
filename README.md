@@ -265,7 +265,7 @@
 | 0247 | [Valid Paranthesis Checker](./DSA/Greedy/valid-paranthesis-checker) | [JAVA](./DSA/Greedy/valid-paranthesis-checker/solution.java) | 🔴 Hard | `Greedy` | `2026-08-28` |
 | 0248 | [Vertical Order Traversal](./DSA/Trees/vertical-order-traversal) | [JAVA](./DSA/Trees/vertical-order-traversal/solution.java) | 🔴 Hard | `Trees` | `2026-11-23` |
 | 0249 | [Word Search](./DSA/Recursion/word-search) | [JAVA](./DSA/Recursion/word-search/solution.java) | 🔴 Hard | `Recursion` | `2026-12-10` |
-| 0250 | [Zig Zag or Spiral Traversal](./DSA/Trees/zig-zag-or-spiral-traversal) | [JAVA](./DSA/Trees/zig-zag-or-spiral-traversal/solution.java) | 🟡 Medium | `Trees` | `2026-11-21` |
+| 0250 | [Zig Zag or Spiral Traversal](./DSA/Trees/zig-zag-or-spiral-traversal) | [JAVA](./DSA/Trees/zig-zag-or-spiral-traversal/solution.java) | 🟡 Medium | `Trees` | `2026-12-30` |
 
 ### SQL (41)
 
