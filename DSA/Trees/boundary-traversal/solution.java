@@ -26,20 +26,18 @@ class Solution {
         }
     }
     void addLeaf(TreeNode root, List<Integer> ans){
-        if(isLeaf(root)){
-            ans.add(root.data);
-        }
-        
+        if(isLeaf(root)) ans.add(root.data);
+
         if(root.left != null) addLeaf(root.left, ans);
         if(root.right != null) addLeaf(root.right, ans);
+
     }
     void addRight(TreeNode root, List<Integer> ans){
         TreeNode curr = root.right;
         List<Integer> temp = new ArrayList<>();
         while(curr != null){
-            if(!isLeaf(curr)){
-                temp.add(curr.data);
-            }
+            if(!isLeaf(curr)) temp.add(curr.data);
+
             if(curr.right != null){
                 curr = curr.right;
             }else{
