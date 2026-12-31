@@ -15,9 +15,8 @@ class Solution {
     void addLeft(TreeNode root, List<Integer> ans){
         TreeNode curr = root.left;
         while(curr != null){
-            if(!isLeaf(curr)){
-                ans.add(curr.data);
-            }
+            if(!isLeaf(curr)) ans.add(curr.data);
+
             if(curr.left != null){
                 curr = curr.left;
             }else{
@@ -30,7 +29,6 @@ class Solution {
 
         if(root.left != null) addLeaf(root.left, ans);
         if(root.right != null) addLeaf(root.right, ans);
-
     }
     void addRight(TreeNode root, List<Integer> ans){
         TreeNode curr = root.right;
