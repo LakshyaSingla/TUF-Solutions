@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **290** | 98 | 137 | 55 | `2026-12-31` |
+| **290** | 98 | 137 | 55 | `2027-01-01` |
 
 ---
 
@@ -42,7 +42,7 @@
 | 0024 | [Check if the Array is Sorted II](./DSA/Arrays/check-if-the-array-is-sorted-ii) | [JAVA](./DSA/Arrays/check-if-the-array-is-sorted-ii/solution.java) | 🟢 Easy | `Arrays` | `2026-08-11` |
 | 0025 | [Check if there exists a subsequence with sum K](./DSA/Recursion/check-if-there-exists-a-subsequence-with-sum-k) | [JAVA](./DSA/Recursion/check-if-there-exists-a-subsequence-with-sum-k/solution.java) | 🟡 Medium | `Recursion` | `2026-12-25` |
 | 0026 | [Check if two trees are identical or not](./DSA/Trees/check-if-two-trees-are-identical-or-not) | [JAVA](./DSA/Trees/check-if-two-trees-are-identical-or-not/solution.java) | 🟡 Medium | `Trees` | `2026-11-16` |
-| 0027 | [Children Sum Property in Binary Tree](./DSA/Trees/children-sum-property-in-binary-tree) | [JAVA](./DSA/Trees/children-sum-property-in-binary-tree/solution.java) | 🟡 Medium | `Trees` | `2026-12-30` |
+| 0027 | [Children Sum Property in Binary Tree](./DSA/Trees/children-sum-property-in-binary-tree) | [JAVA](./DSA/Trees/children-sum-property-in-binary-tree/solution.java) | 🟡 Medium | `Trees` | `2027-01-01` |
 | 0028 | [Combination Sum](./DSA/Recursion/combination-sum) | [JAVA](./DSA/Recursion/combination-sum/solution.java) | 🟡 Medium | `Recursion` | `2026-12-09` |
 | 0029 | [Combination Sum II](./DSA/Recursion/combination-sum-ii) | [JAVA](./DSA/Recursion/combination-sum-ii/solution.java) | 🟡 Medium | `Recursion` | `2026-12-09` |
 | 0030 | [Combination Sum III](./DSA/Recursion/combination-sum-iii) | [JAVA](./DSA/Recursion/combination-sum-iii/solution.java) | 🔴 Hard | `Recursion` | `2026-12-09` |

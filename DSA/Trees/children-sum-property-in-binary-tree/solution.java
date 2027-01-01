@@ -11,9 +11,10 @@ class Solution {
         if(root.left == null && root.right == null) return true;
 
         int left = (root.left != null) ? root.left.val : 0;
-        int right = root.right != null ? root.right.val : 0;
+        int right = (root.right != null) ? root.right.val : 0;
 
         if(left + right != root.val) return false;
-        return checkChildrenSum(root.left) && checkChildrenSum(root.right); 
+
+        return checkChildrenSum(root.left) && checkChildrenSum(root.right);
     }
 }
