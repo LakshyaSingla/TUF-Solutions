@@ -6,9 +6,9 @@
 
 ## 📝 Problem Statement
 
-Given the root of a binary tree. Return all the **root-to-leaf paths** in the binary tree.
+Given the root of a binary tree, return all **root-to-leaf paths** in any order. List each path from the root to its leaf.
 
-A leaf node of a binary tree is the node which does not have a left and right child.
+A leaf has neither a left child nor a right child.
 
 ### Example 1:
 

@@ -13,21 +13,21 @@ class Solution {
         //your code goes here
         List<List<Integer>> ans = new ArrayList<>();
         if(root == null) return ans;
-        List<Integer> path = new ArrayList<>();
-        findPath(root, path, ans);
+        List<Integer> paths = new ArrayList<>();
+        path(root, paths, ans);
         return ans;
     }
-    void findPath(TreeNode root, List<Integer> path, List<List<Integer>> ans){
+    void path(TreeNode root, List<Integer> paths, List<List<Integer>> ans){
         if(root == null) return;
-        path.add(root.data);
+        paths.add(root.data);
 
         if(root.left == null && root.right == null){
-            ans.add(new ArrayList<>(path));
+            ans.add(new ArrayList<>(paths));
         }else{
-            findPath(root.left, path, ans);
-            findPath(root.right, path, ans);
+            path(root.left, paths, ans);
+            path(root.right, paths, ans);
         }
-        path.remove(path.size() - 1);
-        return;
+        paths.remove(paths.size() - 1);
+        
     }
 }
