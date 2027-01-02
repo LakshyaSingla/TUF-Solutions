@@ -9,19 +9,17 @@
  **/
 
 class Solution {
-    boolean isLeaf(TreeNode root){
-        return root.left == null && root.right == null;
+    boolean isLeaf(TreeNode node){
+        return node.left == null && node.right == null;
     }
     void addLeft(TreeNode root, List<Integer> ans){
         TreeNode curr = root.left;
         while(curr != null){
             if(!isLeaf(curr)) ans.add(curr.data);
 
-            if(curr.left != null){
-                curr = curr.left;
-            }else{
-                curr = curr.right;
-            }
+            if(curr.left != null) curr = curr.left;
+            else curr = curr.right;
+
         }
     }
     void addLeaf(TreeNode root, List<Integer> ans){
@@ -36,11 +34,8 @@ class Solution {
         while(curr != null){
             if(!isLeaf(curr)) temp.add(curr.data);
 
-            if(curr.right != null){
-                curr = curr.right;
-            }else{
-                curr = curr.left;
-            }
+            if(curr.right != null) curr = curr.right;
+            else curr = curr.left;
         }
         for(int i = temp.size() - 1; i >= 0; i--){
             ans.add(temp.get(i));
