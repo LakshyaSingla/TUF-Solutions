@@ -1,4 +1,4 @@
-# [Right/Left View of BT](https://takeuforward.org/practice/dsa/right-left-view-of-bt?category=faqs&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [Right/Left View of BT](https://takeuforward.org/practice/dsa/right-left-view-of-bt?category=faqs&source=strivers-a2z-dsa-sheet)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 

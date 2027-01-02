@@ -19,10 +19,7 @@ class Solution {
     }
     void func(TreeNode root, int level, List<Integer> ans){
         if(root == null) return;
-
-        if(ans.size() == level){
-            ans.add(root.data);
-        }
+        if(ans.size() == level) ans.add(root.data);
         func(root.right, level + 1, ans);
         func(root.left, level + 1, ans);
     }
